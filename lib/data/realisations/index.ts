@@ -47,6 +47,7 @@ import { BATCH as W46 } from './2026-W46';
 import { BATCH as W47 } from './2026-W47';
 import { BATCH as W48 } from './2026-W48';
 import { BATCH as W49 } from './2026-W49';
+import { BATCH as W50 } from './2026-W50';
 
 // === Batches hebdomadaires (à enrichir chaque semaine) ===
 // Format : import { BATCH as W18 } from './2026-W18';
@@ -84,4 +85,5 @@ export const BATCHES_HEBDO: RealisationData[] = [
   ...W47,
   ...W48,
   ...W49,
+  ...W50,
 ];
